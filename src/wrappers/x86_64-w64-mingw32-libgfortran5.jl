@@ -3,16 +3,15 @@ export libcutest_double, libcutest_double_a, libcutest_single, libcutest_single_
 
 using CompilerSupportLibraries_jll
 JLLWrappers.@generate_wrapper_header("CUTEst")
-JLLWrappers.@declare_library_product(libcutest_double, "libcutest_double.dll")
+JLLWrappers.@declare_file_product(libcutest_single_a)
 JLLWrappers.@declare_file_product(libcutest_double_a)
 JLLWrappers.@declare_library_product(libcutest_single, "libcutest_single.dll")
-JLLWrappers.@declare_file_product(libcutest_single_a)
+JLLWrappers.@declare_library_product(libcutest_double, "libcutest_double.dll")
 function __init__()
     JLLWrappers.@generate_init_header(CompilerSupportLibraries_jll)
-    JLLWrappers.@init_library_product(
-        libcutest_double,
-        "bin\\libcutest_double.dll",
-        RTLD_LAZY | RTLD_DEEPBIND,
+    JLLWrappers.@init_file_product(
+        libcutest_single_a,
+        "lib\\libcutest_single.a",
     )
 
     JLLWrappers.@init_file_product(
@@ -26,9 +25,10 @@ function __init__()
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
-    JLLWrappers.@init_file_product(
-        libcutest_single_a,
-        "lib\\libcutest_single.a",
+    JLLWrappers.@init_library_product(
+        libcutest_double,
+        "bin\\libcutest_double.dll",
+        RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@generate_init_footer()

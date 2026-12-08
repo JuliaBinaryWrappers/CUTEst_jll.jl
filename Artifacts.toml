@@ -1,105 +1,105 @@
 [[CUTEst]]
 arch = "aarch64"
-git-tree-sha1 = "2bde24111e7db9d375cc208701fa4e644f3419bf"
+git-tree-sha1 = "7c6db1e3c36942f3da407458fd5c6557b2eae99f"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[CUTEst.download]]
-    sha256 = "ec267cf10a8c1adafa3884bea8d1512ded9bf6861e00df0c29205580429f34a2"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "2cd5b80ffe7d857e1f248f0ebb4f9557f8a223c7f67d16ae460071140e970874"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "aarch64"
-git-tree-sha1 = "d53ff1d8f6e0ac78cc6bfdfb38185e3de071aaf1"
+git-tree-sha1 = "1d5970893c9c10def29e4ff96f77dc84c249b170"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[CUTEst.download]]
-    sha256 = "e509129e9bd1c4f918f5f3b66f288ef1f3b5f5d68e34497a30b8f6218d49dc4c"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "2fae0a30857674547c81f9062037729f82a5bb6f9aae49a93b40d5b801daaab6"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "aarch64"
-git-tree-sha1 = "51ddab70424a80c80739964ad83a291438e42fbe"
+git-tree-sha1 = "3e34198fd1fdfd26df341f8b0cf49b48e1f26bf1"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[CUTEst.download]]
-    sha256 = "a5e051df7cf786bbd56793b6e47f6a18534dd4992963a494f353ab4c4d45b506"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "eb4c7268f7a3b27c82c98c49af77cdda8d658536b7b81599c1bb61c01be641f0"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.aarch64-linux-musl-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "aarch64"
-git-tree-sha1 = "ae92e6ca296ae0abfd73fd282f0d13125173a28c"
+git-tree-sha1 = "996c2de5fdb01961109a39c8144e0c0d0ab46f41"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[CUTEst.download]]
-    sha256 = "3ee2d85cf3fb6ca6533b9758a97b9e01f50c040a87579033a46a37c3dc73a5d2"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.aarch64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "51b81f99867851bd3c5e7e63ed94ab53b6e7b8790881d45e20a75e183df395fd"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.aarch64-unknown-freebsd-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "powerpc64le"
-git-tree-sha1 = "d3543ea858cd2469a783f5742fac3b8eef6b0d0a"
+git-tree-sha1 = "2ed61118b7d13b0dbc43ef5bb427de29254645c4"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[CUTEst.download]]
-    sha256 = "2524e7dc096c2871cf433cc9130a60c6e9d47ebf0b29aee3741d0fd63b6996c0"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "327e910a8ec276168028cc33ab25200dbf9f15c3260ba57c0c1590ee88e97940"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "riscv64"
-git-tree-sha1 = "70041cf051f379d1485d82b50b0eac8da640018c"
+git-tree-sha1 = "db4cac40308db462f279a293204d38d9d198b681"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[CUTEst.download]]
-    sha256 = "6c1c6ff4001084eb2cc8b475da44480b135d8e71696c0423440b55b698f26486"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.riscv64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "29c3ac4f03f1241ae4b9628c20b70c2ab1e2c9bd30a59ced82ce23eb1b5fb95d"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.riscv64-linux-gnu-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "x86_64"
-git-tree-sha1 = "21deefddfa6490805029520a3eafa1735621df67"
+git-tree-sha1 = "b55d2e6cc06f187b0874f98c16bad827dd0299c6"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[CUTEst.download]]
-    sha256 = "2a50db022236aebda6269a839bb34430ae692c002839bf32ec3eafdb14f45444"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "f7466452c8686f6f4e497a0473ec104fbc73ec667779a209e9bd1059e08cb1ae"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "x86_64"
-git-tree-sha1 = "6762721df2637990d86e2705496affda0a7e27df"
+git-tree-sha1 = "dfb24aaa6c6cb2e7a3ece8b3ab23d01c1e929823"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[CUTEst.download]]
-    sha256 = "57d06864365e2e2cdbf21dd1b8bf1bdb5c83c78732f9d2103d15b0fbf3e10c85"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "7d3ca0e5a70f66fece0e2b6180081b09ff984253885e22734bc4b67823c0ec4d"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "x86_64"
-git-tree-sha1 = "eaf6f43ea35e11cc68c54f8af14d30264f817951"
+git-tree-sha1 = "1dcfe604b2d362bdc9c2eb332a7ecf919488d95a"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[CUTEst.download]]
-    sha256 = "8b77ad2b03affc02c80f7d8102dca1236a761c6dee93b7161bc884a219a64dd1"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "1072a7d2dde4dab38d74379dc62a4eacc876ba83e56f1e6fbd84524fa92b9feb"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.x86_64-linux-musl-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "x86_64"
-git-tree-sha1 = "02995e6bae02604a7973cdcda19233e15f1fff8a"
+git-tree-sha1 = "0af3a3d85b388488b4617fe99b1cf5ff01d4dd33"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[CUTEst.download]]
-    sha256 = "11c8a4492eb0305914958ba9dc08451f27305289dc9f4e307331492b529fd6f5"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "aa31bf0e5b305664d14ab6ad1cb70f5513a6a78170ede71a5b65ca1bec370726"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[CUTEst]]
 arch = "x86_64"
-git-tree-sha1 = "e200150d211136c181983b2bd1b4ae3ab03ba9fd"
+git-tree-sha1 = "988c63b33e40f7290ca5d88f74649ec9f1dd9dfc"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[CUTEst.download]]
-    sha256 = "d689229e24c5c4f7f38615eac4351f9b90a895840bc5e971427d30c89c25941c"
-    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.0+0/CUTEst.v2.7.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "956d40beb87e9210924e8ba0e6e51615a5735608cd028d38a8004096a788548d"
+    url = "https://github.com/JuliaBinaryWrappers/CUTEst_jll.jl/releases/download/CUTEst-v2.7.2+0/CUTEst.v2.7.2.x86_64-w64-mingw32-libgfortran5.tar.gz"
